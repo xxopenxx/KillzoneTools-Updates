@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "product": "KillzoneTools",
-  "version": "0.7.0-dev.1083",
-  "msi_version": "0.7.11083",
-  "build_number": 1083,
-  "commit": "0389bf321c3374b9086abf1b27d3ac6d0b39598a",
-  "published_at": "2026-12-03T20:31:55.292901Z",
-  "notes": "Napraw rozmiar gier 0 B w panelu instalacji",
+  "version": "0.7.0-dev.1084",
+  "msi_version": "0.7.11084",
+  "build_number": 1084,
+  "commit": "a5d5d0f11abb5720471297d27ef55d64cb8c2cc3",
+  "published_at": "2026-12-03T23:59:04.099361Z",
+  "notes": "Napraw brakujace depoty i rozmiar gier Lua",
   "asset": {
-    "name": "KillzoneTools-build-1083-x64.msi",
-    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1083-x64.msi",
-    "sha256": "5814f27840e8c8886b7308c7eec62a129f311bb8b3dd23862a7c988257957471",
-    "size": 22520723
+    "name": "KillzoneTools-build-1084-x64.msi",
+    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1084-x64.msi",
+    "sha256": "3c331aa18001b05e773c02e8f90b9d2db4416dbc83d6928e2690f1350425cef0",
+    "size": 22528915
   },
   "package": {
-    "name": "KillzoneTools-build-1083-x64.zip",
-    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1083-x64.zip",
-    "sha256": "37d739538da5f27e8a69262ea938a674c905cd54907d6899688fafb4f3a09289",
-    "size": 28709892
+    "name": "KillzoneTools-build-1084-x64.zip",
+    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1084-x64.zip",
+    "sha256": "b8f18cea26cf5ffbc48cc42b44030ab62a018fadb3efb02ee09d8b7c583747e3",
+    "size": 28713087
   }
 }
