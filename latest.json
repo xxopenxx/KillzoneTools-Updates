@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "product": "KillzoneTools",
-  "version": "0.7.0-dev.1080",
-  "msi_version": "0.7.11080",
-  "build_number": 1080,
-  "commit": "0c205b38138bebe7d31edfcbf6f23f04d799aae3",
-  "published_at": "2026-11-15T02:28:43.406967Z",
-  "notes": "Napraw hot-reload nowych gier Steam",
+  "version": "0.7.0-dev.1081",
+  "msi_version": "0.7.11081",
+  "build_number": 1081,
+  "commit": "6c53bbf90d99677a872489d32cc36740472c15d4",
+  "published_at": "2026-12-03T02:43:38.952825Z",
+  "notes": "Uzupełnij rozmiary manifestów w trybie latest",
   "asset": {
-    "name": "KillzoneTools-build-1080-x64.msi",
-    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1080-x64.msi",
-    "sha256": "a2cc0e5c48868a87f2c52aa0233f9e50ef925aa3a2bcdaa9b325f624c34e856e",
-    "size": 22475667
+    "name": "KillzoneTools-build-1081-x64.msi",
+    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1081-x64.msi",
+    "sha256": "41f3d37f467c1a1fe663dd2e46201719234c546be0f0160f49462ff50140b242",
+    "size": 22508435
   },
   "package": {
-    "name": "KillzoneTools-build-1080-x64.zip",
-    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1080-x64.zip",
-    "sha256": "a7327d7633361f4f112b0715d5b4989b828b4c9eb06616189a6cc43091129acc",
-    "size": 28682994
+    "name": "KillzoneTools-build-1081-x64.zip",
+    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1081-x64.zip",
+    "sha256": "5f0047cabe43b825e8abd9ba6e26f4f235993e5a42652fd9c9c0917892439158",
+    "size": 28703375
   }
 }
