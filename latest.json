@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "product": "KillzoneTools",
-  "version": "0.7.0-dev.1082",
-  "msi_version": "0.7.11082",
-  "build_number": 1082,
-  "commit": "d7ee89c5ff3f65b392d6ddf271cb01bd886ed0fd",
-  "published_at": "2026-12-03T03:07:43.958223Z",
-  "notes": "Napraw rozmiary Lua i pełne usuwanie gier",
+  "version": "0.7.0-dev.1083",
+  "msi_version": "0.7.11083",
+  "build_number": 1083,
+  "commit": "0389bf321c3374b9086abf1b27d3ac6d0b39598a",
+  "published_at": "2026-12-03T20:31:55.292901Z",
+  "notes": "Napraw rozmiar gier 0 B w panelu instalacji",
   "asset": {
-    "name": "KillzoneTools-build-1082-x64.msi",
-    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1082-x64.msi",
-    "sha256": "2e5148cee9f3f6b16c2004ac24a42b2a02b8386f12f2d1c51cf73285f7fea353",
-    "size": 22516627
+    "name": "KillzoneTools-build-1083-x64.msi",
+    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1083-x64.msi",
+    "sha256": "5814f27840e8c8886b7308c7eec62a129f311bb8b3dd23862a7c988257957471",
+    "size": 22520723
   },
   "package": {
-    "name": "KillzoneTools-build-1082-x64.zip",
-    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1082-x64.zip",
-    "sha256": "65ad47b1b3c61276dfccbe277fe26cba996e5c805ed787127a5923151a29bd36",
-    "size": 28707445
+    "name": "KillzoneTools-build-1083-x64.zip",
+    "url": "https://raw.githubusercontent.com/xxopenxx/KillzoneTools-Updates/main/KillzoneTools-build-1083-x64.zip",
+    "sha256": "37d739538da5f27e8a69262ea938a674c905cd54907d6899688fafb4f3a09289",
+    "size": 28709892
   }
 }
